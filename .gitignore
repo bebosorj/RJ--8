@@ -1,0 +1,7 @@
+#pragma once
+
+#define FIREBASE_API_KEY "AIzaSyBeAHm65ky0p5mDpSMp6obm3FFcHIF-NCs"
+#define FIREBASE_USER_EMAIL "rjbeboso2@gmail.com"
+#define FIREBASE_USER_PASSWORD "rjbeboso123"
+#define GMAIL_SENDER "rjbeboso2@gmail.com"
+#define GMAIL_APP_PASSWORD "zaaihproydvnuxje"
